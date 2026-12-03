@@ -92,6 +92,7 @@ export class PublicExamQuestions {
   ];
 
   protected readonly exams: ExamPdf[] = [
+    { file: '12-chemistry-pyq-5-mark-questions.pdf', title: { en: 'Previous-Year 5-Mark Questions', ta: 'முந்தைய ஆண்டு 5 மதிப்பெண் வினாக்கள்' }, tag: { en: 'Tamil & English', ta: 'தமிழ் & ஆங்கிலம்' } },
     { file: 'PUBLIC EXAM 3 MARKS T&E.pdf', title: { en: 'Public Exam 3-Mark Questions', ta: 'பொதுத்தேர்வு 3 மதிப்பெண் வினாக்கள்' }, tag: { en: 'Tamil & English', ta: 'தமிழ் & ஆங்கிலம்' } },
     { file: 'PYQ PUBLIC EXAM 2 MARK QUESTION TM.pdf', title: { en: 'Public Exam 2-Mark Questions', ta: 'பொதுத்தேர்வு 2 மதிப்பெண் வினாக்கள்' }, tag: { en: 'Tamil medium', ta: 'தமிழ் வழி' } },
     { file: 'PYQ PUBLIC EXAM 3 MARK T&E.pdf', title: { en: 'Previous-Year 3-Mark Questions', ta: 'முந்தைய ஆண்டு 3 மதிப்பெண் வினாக்கள்' }, tag: { en: 'Tamil & English', ta: 'தமிழ் & ஆங்கிலம்' } },

@@ -27,18 +27,6 @@ export const DOWNLOADS: Download[] = [
     size: '0.6 MB',
   },
   {
-    file: '12-chemistry-pyq-5-mark-questions.pdf',
-    std: 12,
-    title: { en: 'Class 12 Previous-Year 5-Mark Questions', ta: '12ஆம் வகுப்பு முந்தைய ஆண்டு 5 மதிப்பெண் வினாக்கள்' },
-    description: {
-      en: 'Public exam five-mark question collection from March 2020 to July 2026.',
-      ta: 'மார்ச் 2020 முதல் ஜூலை 2026 வரையிலான பொதுத்தேர்வு 5 மதிப்பெண் வினாக்களின் தொகுப்பு.',
-    },
-    medium: { en: 'Tamil + English', ta: 'தமிழ் + ஆங்கிலம்' },
-    pages: 25,
-    size: '1.0 MB',
-  },
-  {
     file: '12-chemistry-one-mark-with-key.pdf',
     std: 12,
     title: { en: 'Class 12 One-Mark Questions (With Key)', ta: '12ஆம் வகுப்பு ஒரு மதிப்பெண் வினாக்கள் (விடைகளுடன்)' },
@@ -110,18 +98,18 @@ export const DOWNLOADS: Download[] = [
     pages: 18,
     size: '0.8 MB',
   },
-  {
-    file: '12-chemistry-star-questions-2026.pdf',
-    std: 12,
-    title: { en: 'Class 12 Public Exam Star Questions', ta: '12ஆம் வகுப்பு பொதுத்தேர்வு புதையல்' },
-    description: {
-      en: 'The 78 most-repeated public exam questions, ranked five-star, three-star and double-star, with the exam sessions they appeared in.',
-      ta: 'பொதுத்தேர்வில் அதிக முறை கேட்கப்பட்ட 78 வினாக்கள் — ஐந்து, மூன்று, இரண்டு நட்சத்திர வரிசையில், கேட்கப்பட்ட தேர்வுகளுடன்.',
-    },
-    medium: { en: 'Tamil + English', ta: 'தமிழ் + ஆங்கிலம்' },
-    pages: 7,
-    size: '10.6 MB',
-  },
+  // {
+  //   file: '12-chemistry-star-questions-2026.pdf',
+  //   std: 12,
+  //   title: { en: 'Class 12 Public Exam Star Questions', ta: '12ஆம் வகுப்பு பொதுத்தேர்வு புதையல்' },
+  //   description: {
+  //     en: 'The 78 most-repeated public exam questions, ranked five-star, three-star and double-star, with the exam sessions they appeared in.',
+  //     ta: 'பொதுத்தேர்வில் அதிக முறை கேட்கப்பட்ட 78 வினாக்கள் — ஐந்து, மூன்று, இரண்டு நட்சத்திர வரிசையில், கேட்கப்பட்ட தேர்வுகளுடன்.',
+  //   },
+  //   medium: { en: 'Tamil + English', ta: 'தமிழ் + ஆங்கிலம்' },
+  //   pages: 7,
+  //   size: '10.6 MB',
+  // },
   {
     file: '11-chemistry-question-bank-tamil-2025-26.pdf',
     std: 11,
