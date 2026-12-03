@@ -3515,6 +3515,14 @@ html[data-theme="dark"] .download-card .chip {
   .download-card, .download-actions .btn { transition: none }
 }
 
+/* Study material: "view all" button and full list page */
+.download-more { display: flex; justify-content: center; margin-top: 26px }
+.download-group { margin: 30px 0 14px; font-family: var(--serif); font-size: 22px; color: var(--forest) }
+
+@media (max-width: 620px) {
+  .download-more .btn { width: 100%; justify-content: center }
+}
+
 /* Social channel cards: coordinated dark theme */
 .social-grid {
   gap: 18px;
