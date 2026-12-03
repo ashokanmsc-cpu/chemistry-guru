@@ -9,6 +9,14 @@ interface ExamPdf {
   tag: { en: string; ta: string };
 }
 
+interface ExamPage {
+  file: string;
+  badge: string;
+  title: { en: string; ta: string };
+  tag: { en: string; ta: string };
+  action: { en: string; ta: string };
+}
+
 @Component({
   selector: 'app-public-exam-questions',
   imports: [TranslatePipe],
@@ -24,9 +32,21 @@ interface ExamPdf {
           </div>
         </div>
         <div class="public-exam-grid">
+          @for (page of pages; track page.file; let i = $index) {
+            <a class="ppt-card" [href]="'exam-practice/' + page.file" target="_blank" rel="noopener" [style.--card-index]="i">
+              <span class="ppt-card-top">
+                <span class="ppt-card-context">
+                  <span class="ppt-standard">{{ language.pick(page.tag) }}</span>
+                </span>
+                <span class="pdf-badge" aria-hidden="true">{{ page.badge }}</span>
+              </span>
+              <span class="ppt-card-title">{{ language.pick(page.title) }}</span>
+              <span class="ppt-open">{{ language.pick(page.action) }} <span aria-hidden="true">↗</span></span>
+            </a>
+          }
           @for (item of exams; track item.file; let i = $index) {
             <button class="ppt-card" type="button" (click)="openPdf(item, pdfDialog)"
-                    [attr.aria-label]="language.pick(item.title) + ' PDF'" [style.--card-index]="i">
+                    [attr.aria-label]="language.pick(item.title) + ' PDF'" [style.--card-index]="i + pages.length">
               <span class="ppt-card-top">
                 <span class="ppt-card-context">
                   <span class="ppt-standard">{{ language.pick(item.tag) }}</span>
@@ -65,6 +85,12 @@ export class PublicExamQuestions {
   private readonly sanitizer = inject(DomSanitizer);
   protected activePdfUrl: SafeResourceUrl | null = null;
   protected activeExam: ExamPdf | null = null;
+  /** Self-contained interactive pages in public/exam-practice/. */
+  protected readonly pages: ExamPage[] = [
+    { file: '12-chemistry-one-mark-test.html', badge: 'TEST', title: { en: 'Public Exam One-Mark Online Test', ta: 'பொதுத்தேர்வு 1 மதிப்பெண் இணையத் தேர்வு' }, tag: { en: 'Class 12 · 210 questions', ta: '12ஆம் வகுப்பு · 210 வினாக்கள்' }, action: { en: 'Start test', ta: 'தேர்வைத் தொடங்க' } },
+    { file: '12-chemistry-pyq-question-bank.html', badge: 'PYQ', title: { en: '14 Public Exams: 1, 2, 3 & 5-Mark Question Bank', ta: '14 பொதுத்தேர்வுகள்: 1, 2, 3, 5 மதிப்பெண் வினா வங்கி' }, tag: { en: 'Class 12 · 2020–2026', ta: '12ஆம் வகுப்பு · 2020–2026' }, action: { en: 'Open question bank', ta: 'வினா வங்கியைத் திறக்க' } },
+  ];
+
   protected readonly exams: ExamPdf[] = [
     { file: 'PUBLIC EXAM 3 MARKS T&E.pdf', title: { en: 'Public Exam 3-Mark Questions', ta: 'பொதுத்தேர்வு 3 மதிப்பெண் வினாக்கள்' }, tag: { en: 'Tamil & English', ta: 'தமிழ் & ஆங்கிலம்' } },
     { file: 'PYQ PUBLIC EXAM 2 MARK QUESTION TM.pdf', title: { en: 'Public Exam 2-Mark Questions', ta: 'பொதுத்தேர்வு 2 மதிப்பெண் வினாக்கள்' }, tag: { en: 'Tamil medium', ta: 'தமிழ் வழி' } },

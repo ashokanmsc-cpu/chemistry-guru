@@ -2109,7 +2109,7 @@ html[data-theme="light"] .theme-btn .icon-moon {
 
 .public-exam-grid {
   display: grid;
-  grid-template-columns: repeat(4, minmax(0, 1fr));
+  grid-template-columns: repeat(3, minmax(0, 1fr));
   gap: 16px
 }
 
@@ -2122,6 +2122,8 @@ html[data-theme="light"] .theme-btn .icon-moon {
 .public-exam-grid .ppt-card-title {
   font-size: 20px
 }
+
+a.ppt-card { color: inherit; text-decoration: none }
 
 .ppt-card {
   --ppt-accent: var(--gold);

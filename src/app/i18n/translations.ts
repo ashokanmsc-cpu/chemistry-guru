@@ -75,7 +75,7 @@ export const TRANSLATIONS = {
   'dl.view': { en: 'View', ta: 'பார்க்க' },
   'exam.kicker': { en: 'Public exam practice', ta: 'பொதுத்தேர்வு பயிற்சி' },
   'exam.title': { en: 'Public Exam Questions', ta: 'பொதுத்தேர்வு வினாக்கள்' },
-  'exam.text': { en: 'Open and revise public exam question PDFs for quick practice.', ta: 'விரைவான பயிற்சிக்காக பொதுத்தேர்வு வினா PDF-களைத் திறந்து படிக்கவும்.' },
+  'exam.text': { en: 'Take the online one-mark test, browse past papers and open question PDFs for quick practice.', ta: 'ஒரு மதிப்பெண் இணையத் தேர்வை எழுதவும், முந்தைய வினாத்தாள்களையும் வினா PDF-களையும் திறந்து பயிற்சி செய்யவும்.' },
   'ppt.kicker': { en: 'Class 12 presentations', ta: '12ஆம் வகுப்பு விளக்கக்காட்சிகள்' },
   'ppt.title': { en: 'PPT', ta: 'PPT' },
   'ppt.class12': { en: 'Class XII', ta: 'பன்னிரண்டாம் வகுப்பு' },
